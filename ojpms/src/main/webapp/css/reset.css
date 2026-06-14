@@ -1,0 +1,223 @@
+:root{
+
+    --primary:#8b5cf6;
+    --primary-hover:#7c3aed;
+
+    --danger:#ef4444;
+
+    --text:#111827;
+    --muted:#64748b;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    linear-gradient(
+    rgba(139,92,246,.08),
+    rgba(79,70,229,.08));
+}
+
+.reset-page{
+
+    width:100%;
+
+    padding:20px;
+}
+
+.reset-card{
+
+    width:100%;
+    max-width:500px;
+
+    margin:auto;
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:40px;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.08);
+}
+
+.card-header{
+
+    text-align:center;
+
+    margin-bottom:30px;
+}
+
+.card-header h1{
+
+    color:var(--primary);
+
+    margin-bottom:10px;
+}
+
+.card-header p{
+
+    color:var(--muted);
+}
+
+.form-group{
+
+    margin-bottom:20px;
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:var(--text);
+}
+
+.form-group input{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-size:15px;
+}
+
+.form-group input:focus{
+
+    border-color:var(--primary);
+}
+
+.reset-btn{
+
+    width:100%;
+
+    border:none;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    background:var(--primary);
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.reset-btn:hover{
+
+    background:var(--primary-hover);
+}
+
+.message{
+
+    margin-top:15px;
+
+    text-align:center;
+
+    color:var(--danger);
+
+    font-weight:600;
+}
+
+.login-link{
+
+    text-align:center;
+
+    margin-top:20px;
+}
+
+.login-link a{
+
+    text-decoration:none;
+
+    color:var(--primary);
+
+    font-weight:600;
+}
+
+.login-link a:hover{
+
+    text-decoration:underline;
+}
+
+/* DARK MODE */
+
+body.dark{
+
+    background:#0f172a;
+}
+
+body.dark .reset-card{
+
+    background:#1e293b;
+}
+
+body.dark .card-header p{
+
+    color:#cbd5e1;
+}
+
+body.dark .form-group label{
+
+    color:white;
+}
+
+body.dark .form-group input{
+
+    background:#334155;
+
+    border-color:#475569;
+
+    color:white;
+}
+
+body.dark .form-group input::placeholder{
+
+    color:#94a3b8;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .reset-card{
+
+        padding:25px;
+    }
+
+    .card-header h1{
+
+        font-size:1.8rem;
+    }
+}

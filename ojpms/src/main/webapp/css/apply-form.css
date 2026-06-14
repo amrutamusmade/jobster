@@ -1,0 +1,230 @@
+:root{
+
+    --primary:#8b5cf6;
+    --primary-hover:#7c3aed;
+
+    --success:#22c55e;
+
+    --bg:#f8fafc;
+    --card:#ffffff;
+
+    --text:#111827;
+    --muted:#64748b;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+    rgba(139,92,246,.08),
+    rgba(79,70,229,.08));
+
+    color:var(--text);
+}
+
+.apply-page{
+
+    display:flex;
+
+    justify-content:center;
+
+    padding:50px 20px;
+}
+
+.apply-card{
+
+    width:100%;
+    max-width:700px;
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:35px;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.08);
+}
+
+.card-header{
+
+    text-align:center;
+
+    margin-bottom:30px;
+}
+
+.card-header h1{
+
+    color:var(--primary);
+
+    margin-bottom:8px;
+}
+
+.card-header p{
+
+    color:var(--muted);
+}
+
+.job-info{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:15px;
+
+    margin-bottom:25px;
+}
+
+.job-info div{
+
+    background:#f5f3ff;
+
+    padding:18px;
+
+    border-radius:14px;
+}
+
+.job-info span{
+
+    font-size:.9rem;
+
+    color:var(--muted);
+}
+
+.job-info h3{
+
+    margin-top:5px;
+
+    color:var(--primary);
+}
+
+.form-group{
+
+    margin-bottom:20px;
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+}
+
+.form-group input,
+.form-group select{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-size:15px;
+}
+
+.form-group input:focus,
+.form-group select:focus{
+
+    border-color:var(--primary);
+}
+
+.apply-btn{
+
+    width:100%;
+
+    border:none;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    background:var(--primary);
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.apply-btn:hover{
+
+    background:var(--primary-hover);
+}
+
+.error-box{
+
+    background:#fee2e2;
+
+    color:#dc2626;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+}
+
+body.dark{
+
+    background:#0f172a;
+}
+
+body.dark .apply-card{
+
+    background:#1e293b;
+}
+
+body.dark .card-header p,
+body.dark .job-info span{
+
+    color:#cbd5e1;
+}
+
+body.dark .job-info div{
+
+    background:#312e81;
+}
+
+body.dark .form-group input,
+body.dark .form-group select{
+
+    background:#334155;
+
+    border-color:#475569;
+
+    color:white;
+}
+
+@media(max-width:768px){
+
+    .job-info{
+
+        grid-template-columns:1fr;
+    }
+
+    .apply-card{
+
+        padding:25px;
+    }
+}

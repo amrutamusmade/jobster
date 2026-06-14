@@ -5,8 +5,9 @@ import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
-import com.jsp.ojpms.User;
+
 import com.jsp.ojpms.dao.UserDao;
+import com.jsp.ojpms.entity.User;
 import com.jsp.ojpms.util.PasswordUtil;
 @WebServlet(value="/edituserprofile")
 public class EditUserProfileController extends HttpServlet{

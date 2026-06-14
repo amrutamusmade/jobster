@@ -1,41 +1,93 @@
-<%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
 <%@ page isELIgnored="false" %>
+
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="ISO-8859-1">
-<title>User Dashboard</title>
-<style>
-    body { font-family: Arial, sans-serif; background: #f0f4f8; padding: 30px; }
-    h1 { color: #1e3a8a; }
-    .dash-links a {
-        display: inline-block; margin: 10px 10px 0 0;
-        padding: 12px 24px; background: #2563eb; color: white;
-        border-radius: 8px; text-decoration: none; font-weight: bold;
-    }
-    .dash-links a:hover { background: #1d4ed8; }
-    .dash-links a.green { background: #22c55e; }
-    .dash-links a.red { background: #ef4444; }
-</style>
+
+<meta charset="UTF-8">
+
+<title>Jobster | User Dashboard</title>
+
+<link rel="stylesheet"
+href="<%=request.getContextPath()%>/css/navbar.css">
+
+<link rel="stylesheet"
+href="<%=request.getContextPath()%>/css/user-dashboard.css">
+
 </head>
+
 <body>
 
 <%
-    if (session.getAttribute("user") == null) {
+    if(session.getAttribute("user")==null){
         response.sendRedirect("login.jsp");
         return;
     }
 %>
 
-<h1>Welcome, ${user.name}!</h1>
-<p>What would you like to do today?</p>
+<jsp:include page="navbar.jsp"/>
 
-<div class="dash-links">
-    <a href="viewjob">Browse Jobs</a>
-    <a href="my-applications" class="green">My Applications & Status</a>
-    <a href="profile.jsp">My Profile</a>
-    <a href="logout" class="red">Logout</a>
+<div class="dashboard-page">
+
+    <div class="hero-section">
+
+        <h1>Welcome, ${user.name} 👋</h1>
+
+        <p>
+            Find your dream job and track your applications.
+        </p>
+
+    </div>
+
+    <div class="dashboard-grid">
+
+        <a href="viewjob" class="dashboard-card browse">
+
+            <div class="card-icon">💼</div>
+
+            <h3>Browse Jobs</h3>
+
+            <p>Explore available opportunities.</p>
+
+        </a>
+
+        <a href="my-applications" class="dashboard-card applications">
+
+            <div class="card-icon">📄</div>
+
+            <h3>My Applications</h3>
+
+            <p>Track status of your applications.</p>
+
+        </a>
+
+        <a href="profile.jsp" class="dashboard-card profile">
+
+            <div class="card-icon">👤</div>
+
+            <h3>My Profile</h3>
+
+            <p>View and update your profile information.</p>
+
+        </a>
+
+        <a href="logout" class="dashboard-card logout">
+
+            <div class="card-icon">🚪</div>
+
+            <h3>Logout</h3>
+
+            <p>Sign out from your account.</p>
+
+        </a>
+
+    </div>
+
 </div>
+
+<script src="<%=request.getContextPath()%>/js/theme.js"></script>
 
 </body>
 </html>

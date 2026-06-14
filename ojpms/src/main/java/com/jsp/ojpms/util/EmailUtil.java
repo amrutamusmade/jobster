@@ -12,8 +12,8 @@ import javax.mail.internet.MimeMessage;
 
 public class EmailUtil {
 	
-	private static String FROM="dawaneadi@gmail.com";
-	private static String PASSWORD ="jndodptqptxdlfdw";
+	private static String FROM="amu.musmade@gmail.com";
+	private static String PASSWORD ="tilknstibbbjhcmt";
 	
 	
 	public static void sendEmail(String to , String subject , String textMessage) {

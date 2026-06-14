@@ -1,0 +1,301 @@
+:root{
+
+    --primary:#8b5cf6;
+    --primary-hover:#7c3aed;
+
+    --success:#22c55e;
+    --danger:#ef4444;
+    --warning:#f59e0b;
+
+    --text:#111827;
+    --muted:#64748b;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+    rgba(139,92,246,.08),
+    rgba(79,70,229,.08));
+}
+
+.applicants-page{
+
+    max-width:1400px;
+
+    margin:auto;
+
+    padding:40px 25px;
+}
+
+.page-header{
+
+    text-align:center;
+
+    margin-bottom:30px;
+}
+
+.page-header h1{
+
+    color:var(--primary);
+
+    font-size:2.8rem;
+
+    margin-bottom:10px;
+}
+
+.page-header p{
+
+    color:var(--muted);
+}
+
+.job-summary{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.08);
+}
+
+.job-summary h2{
+
+    color:var(--primary);
+
+    margin-bottom:8px;
+}
+
+.job-summary span{
+
+    color:var(--muted);
+}
+
+.applicants-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fill,minmax(380px,1fr));
+
+    gap:25px;
+}
+
+.applicant-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.applicant-card:hover{
+
+    transform:translateY(-5px);
+}
+
+.candidate-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+.candidate-header h3{
+
+    color:var(--primary);
+}
+
+.candidate-info{
+
+    line-height:2;
+}
+
+.status-APPLIED{
+
+    color:var(--warning);
+    font-weight:bold;
+}
+
+.status-SHORTLISTED{
+
+    color:var(--success);
+    font-weight:bold;
+}
+
+.status-REJECTED{
+
+    color:var(--danger);
+    font-weight:bold;
+}
+
+.status-HIRED{
+
+    color:var(--primary);
+    font-weight:bold;
+}
+
+.resume-btn{
+
+    display:block;
+
+    text-align:center;
+
+    margin-top:18px;
+
+    padding:12px;
+
+    border-radius:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:600;
+}
+
+.resume-btn:hover{
+
+    background:#1d4ed8;
+}
+
+.status-form{
+
+    margin-top:20px;
+}
+
+.status-form select{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:12px;
+
+    margin-bottom:12px;
+}
+
+.update-btn{
+
+    width:100%;
+
+    border:none;
+
+    padding:12px;
+
+    border-radius:12px;
+
+    background:var(--primary);
+
+    color:white;
+
+    font-weight:700;
+
+    cursor:pointer;
+}
+
+.update-btn:hover{
+
+    background:var(--primary-hover);
+}
+
+.back-section{
+
+    text-align:center;
+
+    margin-top:35px;
+}
+
+.back-link{
+
+    color:var(--primary);
+
+    text-decoration:none;
+
+    font-weight:600;
+}
+
+.empty-card{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,.08);
+}
+
+body.dark{
+
+    background:#0f172a;
+}
+
+body.dark .job-summary,
+body.dark .applicant-card,
+body.dark .empty-card{
+
+    background:#1e293b;
+
+    color:white;
+}
+
+body.dark .page-header p,
+body.dark .job-summary span{
+
+    color:#cbd5e1;
+}
+
+body.dark select{
+
+    background:#334155;
+
+    color:white;
+
+    border-color:#475569;
+}
+
+@media(max-width:768px){
+
+    .page-header h1{
+
+        font-size:2rem;
+    }
+
+    .applicants-page{
+
+        padding:20px;
+    }
+}

@@ -1,6 +1,8 @@
 package com.jsp.ojpms.dao;
 
 import com.jsp.ojpms.dao.ApplicationDao;
+import com.jsp.ojpms.entity.Job;
+import com.jsp.ojpms.entity.User;
 
 import java.util.List;
 
@@ -8,8 +10,6 @@ import javax.persistence.EntityManager;
 import javax.persistence.EntityTransaction;
 import javax.persistence.Query;
 
-import com.jsp.ojpms.Job;
-import com.jsp.ojpms.User;
 import com.jsp.ojpms.util.JPAUtil;
 
 public class JobDao {

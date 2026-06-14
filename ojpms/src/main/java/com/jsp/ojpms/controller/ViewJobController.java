@@ -9,8 +9,8 @@ import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 
-import com.jsp.ojpms.Job;
 import com.jsp.ojpms.dao.JobDao;
+import com.jsp.ojpms.entity.Job;
 
 @WebServlet (value="/viewjob")
 public class ViewJobController extends HttpServlet {

@@ -10,11 +10,11 @@ import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 import javax.servlet.http.HttpSession;
 
-import com.jsp.ojpms.Application;
-import com.jsp.ojpms.Job;
-import com.jsp.ojpms.User;
 import com.jsp.ojpms.dao.ApplicationDao;
 import com.jsp.ojpms.dao.JobDao;
+import com.jsp.ojpms.entity.Application;
+import com.jsp.ojpms.entity.Job;
+import com.jsp.ojpms.entity.User;
 import com.jsp.ojpms.util.EmailUtil;
 
 @WebServlet("/view-applicants")

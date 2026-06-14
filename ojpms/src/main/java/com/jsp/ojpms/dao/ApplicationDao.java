@@ -6,7 +6,7 @@ import javax.persistence.EntityManager;
 import javax.persistence.EntityTransaction;
 import javax.persistence.Query;
 
-import com.jsp.ojpms.Application;
+import com.jsp.ojpms.entity.Application;
 import com.jsp.ojpms.util.JPAUtil;
 
 public class ApplicationDao {

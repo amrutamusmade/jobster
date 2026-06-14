@@ -1,57 +1,108 @@
-<%@ page language="java" contentType="text/html; charset=ISO-8859-1" pageEncoding="ISO-8859-1"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+pageEncoding="UTF-8"%>
 <%@ page isELIgnored="false" %>
+
 <!DOCTYPE html>
+
 <html>
 <head>
-<meta charset="ISO-8859-1">
-<title>Edit Job</title>
-<style>
-    body { font-family: Arial, sans-serif; background: #f0f4f8; display: flex; justify-content: center; padding: 40px; }
-    .form-box { background: white; padding: 35px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 500px; }
-    h2 { color: #1e3a8a; margin-bottom: 20px; }
-    label { display: block; margin-top: 15px; font-weight: bold; color: #333; }
-    input[type=text], input[type=number], textarea {
-        width: 100%; padding: 10px; margin-top: 5px;
-        border: 1px solid #ccc; border-radius: 8px; font-size: 14px;
-    }
-    textarea { height: 100px; resize: vertical; }
-    .btn-save { margin-top: 25px; width: 100%; padding: 12px; background: #f59e0b; color: white; border: none; border-radius: 8px; font-size: 16px; cursor: pointer; font-weight: bold; }
-    .btn-save:hover { background: #d97706; }
-    .back-link { display: block; margin-top: 15px; color: #2563eb; text-decoration: none; text-align: center; }
-</style>
+
+<meta charset="UTF-8">
+
+<title>Jobster | Edit Job</title>
+
+<link rel="stylesheet"
+href="<%=request.getContextPath()%>/css/navbar.css">
+
+<link rel="stylesheet"
+href="<%=request.getContextPath()%>/css/edit-job.css">
+
 </head>
+
 <body>
 
 <%
-    if (session.getAttribute("user") == null) {
-        response.sendRedirect("login.jsp");
-        return;
-    }
+if(session.getAttribute("user")==null){
+response.sendRedirect("login.jsp");
+return;
+}
 %>
 
-<div class="form-box">
-    <h2>Edit Job</h2>
+<jsp:include page="navbar.jsp"/>
+
+<div class="edit-page">
+
+```
+<div class="edit-card">
+
+    <div class="card-header">
+        <h1>Edit Job</h1>
+        <p>Update job details and save changes.</p>
+    </div>
 
     <form action="edit-job" method="post">
-        <input type="hidden" name="jobId" value="${job.id}">
 
-        <label>Job Title</label>
-        <input type="text" name="title" value="${job.title}" required>
+        <input type="hidden"
+               name="jobId"
+               value="${job.id}">
 
-        <label>Description</label>
-        <textarea name="description" required>${job.description}</textarea>
+        <div class="form-group">
+            <label>Job Title</label>
 
-        <label>Location</label>
-        <input type="text" name="location" value="${job.location}" required>
+            <input type="text"
+                   name="title"
+                   value="${job.title}"
+                   required>
+        </div>
 
-        <label>Salary (₹)</label>
-        <input type="number" name="salary" value="${job.salary}" step="0.01" required>
+        <div class="form-group">
+            <label>Description</label>
 
-        <button type="submit" class="btn-save">Save Changes</button>
+            <textarea name="description"
+                      required>${job.description}</textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Location</label>
+
+            <input type="text"
+                   name="location"
+                   value="${job.location}"
+                   required>
+        </div>
+
+        <div class="form-group">
+            <label>Salary (₹)</label>
+
+            <input type="number"
+                   name="salary"
+                   value="${job.salary}"
+                   step="0.01"
+                   required>
+        </div>
+
+        <button type="submit"
+                class="save-btn">
+
+            Save Changes
+
+        </button>
+
     </form>
 
-    <a href="recruiter-home" class="back-link">← Back to Dashboard</a>
+    <a href="recruiter-home"
+       class="back-link">
+
+        ← Back to Dashboard
+
+    </a>
+
 </div>
+```
+
+</div>
+
+<script src="<%=request.getContextPath()%>/js/theme.js"></script>
 
 </body>
 </html>

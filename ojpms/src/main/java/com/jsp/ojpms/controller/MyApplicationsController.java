@@ -12,9 +12,9 @@ import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 import javax.servlet.http.HttpSession;
 
-import com.jsp.ojpms.Application;
-import com.jsp.ojpms.User;
 import com.jsp.ojpms.dao.ApplicationDao;
+import com.jsp.ojpms.entity.Application;
+import com.jsp.ojpms.entity.User;
 
 @WebServlet("/my-applications")
 public class MyApplicationsController extends HttpServlet {

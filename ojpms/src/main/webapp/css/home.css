@@ -1,0 +1,179 @@
+:root {
+    --primary: #8b5cf6;
+    --bg: #ffffff;
+    --text: #1e293b;
+    --glass: rgba(255,255,255,0.15);
+    --nav-bg: #f8fafc;
+}
+
+/* 🌙 DARK MODE VARIABLES */
+body.dark {
+    --bg: #0f172a;
+    --text: #ffffff;
+    --glass: rgba(255,255,255,0.08);
+    --nav-bg: #020617;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    overflow: hidden;
+}
+
+/* NAVBAR FIX */
+.navbar {
+    background: var(--nav-bg);
+}
+
+.nav-links a {
+    color: var(--text);
+}
+
+/* HERO */
+.hero {
+    height: calc(100vh - 70px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background:
+        linear-gradient(rgba(79,70,229,0.6), rgba(139,92,246,0.6)),
+        url("https://images.unsplash.com/photo-1521791136064-7986c2920216");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 900px;
+    width: 100%;
+}
+
+/* TEXT */
+.hero h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+    margin-bottom: 30px;
+}
+
+.btn {
+    padding: 12px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 5px;
+    display: inline-block;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-secondary {
+    background: white;
+    color: var(--primary);
+}
+
+/* DARK BUTTON FIX */
+body.dark .btn-secondary {
+    background: #1e293b;
+    color: white;
+}
+
+/* CATEGORIES */
+.categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.category {
+    padding: 14px;
+    border-radius: 14px;
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.category:hover {
+    transform: translateY(-5px);
+}
+
+/* 📱 TABLET */
+@media (max-width: 900px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .categories {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 📱 MOBILE */
+@media (max-width: 600px) {
+    body {
+        overflow: auto;
+    }
+
+    .hero {
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .categories {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* DARK MODE */
+
+body.dark {
+    background: #0f172a;
+    color: white;
+}
+
+body.dark .navbar {
+    background: #0f172a;
+}
+
+body.dark .nav-links a {
+    color: white;
+}
+
+body.dark .hero {
+    filter: brightness(0.7);
+}
+
+body.dark .btn-secondary {
+    background: #1e293b;
+    color: white;
+}

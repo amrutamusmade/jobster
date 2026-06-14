@@ -9,8 +9,8 @@ import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 import javax.servlet.http.HttpSession;
 
-import com.jsp.ojpms.Job;
 import com.jsp.ojpms.dao.JobDao;
+import com.jsp.ojpms.entity.Job;
 
 @WebServlet("/edit-job")
 public class EditJobController extends HttpServlet {

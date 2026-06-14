@@ -10,10 +10,10 @@ import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 import javax.servlet.http.HttpSession;
 
-import com.jsp.ojpms.Job;
-import com.jsp.ojpms.User;
 import com.jsp.ojpms.dao.JobDao;
 import com.jsp.ojpms.dao.UserDao;
+import com.jsp.ojpms.entity.Job;
+import com.jsp.ojpms.entity.User;
 import com.jsp.ojpms.util.EmailUtil;
 
 @WebServlet(value = "/postjob")

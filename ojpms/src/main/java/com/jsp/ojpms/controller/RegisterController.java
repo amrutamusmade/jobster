@@ -8,8 +8,8 @@ import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 
-import com.jsp.ojpms.User;
 import com.jsp.ojpms.dao.UserDao;
+import com.jsp.ojpms.entity.User;
 
 @WebServlet (value="/register")
 public class RegisterController extends HttpServlet {
